@@ -1,0 +1,13 @@
+/* Write your CSS here */
+.main-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  min-width: 100vw;
+}
+.chrono-container {
+  width: 80%;
+  height: 80vh;
+}

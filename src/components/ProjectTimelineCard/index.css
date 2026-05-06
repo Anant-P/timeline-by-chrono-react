@@ -1,0 +1,9 @@
+/* Write your CSS here */
+.project-card-img {
+  width: 100%;
+}
+.link-text {
+  text-decoration: none;
+  color: #0967d2;
+  cursor: pointer;
+}

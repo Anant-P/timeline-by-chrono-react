@@ -1,0 +1,39 @@
+/* Write your CSS here */
+.course-card {
+  width: 400px;
+  padding: 16px;
+}
+.heading-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.course-heading {
+  font-size: 28px;
+}
+
+.time-container {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.tags-contianer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  width: 100%;
+  padding: 0;
+}
+.tags-list {
+  background-color: slategray;
+  color: #1e293b;
+  padding: 0 4px;
+  list-style: none;
+  border-radius: 4px;
+}
+.tags-list-para {
+  font-size: 12px;
+  font-weight: bold;
+  margin: 6px;
+}
